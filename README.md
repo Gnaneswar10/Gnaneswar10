@@ -1,16 +1,18 @@
-### Hi there 👋
+Hi, I'm Gnaneswar Raju👋
 
-<!--
-**Gnaneswar10/Gnaneswar10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CS Student | 💻 Python & Django Developer  
+🚀 Interested in Web Development & Data Analysis  
 
-Here are some ideas to get you started:
+ 🛠 Skills
+- Python, Java, C++
+- Django, HTML, CSS, Bootstrap
+- MySQL, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 📌 Projects
+- E-commerce Web App (Django)
+- CRUD Application
+- Data Analysis Dashboard (Excel)
+
+ 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/gnaneswar-raju/
+- Email: gnaneswarraju10@gmail.com
